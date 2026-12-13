@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" fill="none" stroke="#4f7cff" stroke-width="1.5">
+  <path d="M320 40H220l-40 40H90M320 90H250l-60 60v70M320 150h-40l-30 30v140M320 220h-20v100M180 0v40l-30 30H40"/>
+  <g fill="#4f7cff" stroke="none"><circle cx="90" cy="80" r="4"/><circle cx="190" cy="220" r="4"/><circle cx="40" cy="70" r="4"/></g>
+  <circle cx="220" cy="40" r="6"/><circle cx="250" cy="180" r="6"/>
+</svg>

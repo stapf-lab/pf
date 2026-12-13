@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oliver Stapf | Developer</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="progress" aria-hidden="true"></div>
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="Oliver Stapf"><svg viewBox="0 0 116 48" width="68" height="28" aria-hidden="true"><g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path stroke="#4f7cff" d="M15 12L4 24l11 12M87 38l8-28M101 12l11 12-11 12"/><g stroke="currentColor"><circle cx="37" cy="24" r="12"/><path d="M73 12H64.500a6 6 0 0 0 0 12h2a6 6 0 0 1 0 12H58"/></g></g></svg>Oliver Stapf</a>
+      <nav>
+        <a href="#projects"><span lang="en">Projects</span><span lang="da">Projekter</span></a>
+        <a href="#about"><span lang="en">About</span><span lang="da">Om mig</span></a>
+        <a href="#contact"><span lang="en">Contact</span><span lang="da">Kontakt</span></a>
+        <button id="lang-button" type="button">Dansk</button>
+        <button id="theme-button" type="button"><span lang="en">Light / dark</span><span lang="da">Lys / mørk</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div>
+        <h1><span lang="en">I build websites for real businesses.</span><span lang="da">Jeg bygger hjemmesider til rigtige virksomheder.</span></h1>
+        <div class="hero-foot">
+          <p><span lang="en">I'm Oliver Stapf, a self-taught developer in Denmark. I built the two websites below from scratch with Next.js.</span><span lang="da">Jeg er Oliver Stapf, selvlært udvikler i Danmark. Jeg har bygget de to hjemmesider herunder fra bunden med Next.js.</span></p>
+          <div class="actions">
+            <a class="button" href="#projects"><span lang="en">See my work</span><span lang="da">Se mit arbejde</span></a>
+            <a class="button ghost" href="#contact"><span lang="en">Contact me</span><span lang="da">Kontakt mig</span></a>
+          </div>
+        </div>
+        </div>
+        <div class="terminal">
+          <p class="term-bar">oliver@portfolio</p>
+          <div class="term-out" aria-live="polite"></div>
+          <div class="term-cmds">
+            <button type="button" data-cmd="about">about</button>
+            <button type="button" data-cmd="projects">projects</button>
+            <button type="button" data-cmd="skills">skills</button>
+            <button type="button" data-cmd="contact">contact</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>Angular</li><li>Node.js</li><li>Tailwind CSS</li></ul><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>Angular</li><li>Node.js</li><li>Tailwind CSS</li></ul></div>
+
+    <section id="projects" aria-label="Projects">
+      <div class="wrap carousel-bar">
+        <h2><span lang="en">Projects</span><span lang="da">Projekter</span></h2>
+        <div class="controls">
+          <button class="button ghost" id="prev" type="button" aria-label="Previous project">←</button>
+          <span id="count" aria-live="polite">1 / 2</span>
+          <button class="button ghost" id="next" type="button" aria-label="Next project">→</button>
+        </div>
+      </div>
+      <div class="track">
+    <article class="project havn">
+      <div class="wrap">
+        <div class="project-head">
+          <h3>Sikker Havn Ergoterapi</h3>
+          <p class="kind"><span lang="en">Website for an occupational therapy clinic</span><span lang="da">Hjemmeside til en ergoterapiklinik</span></p>
+        </div>
+        <a class="preview" href="https://mayaergo.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <span class="window"><span class="address">mayaergo.vercel.app</span><span class="screen"><span class="loading">Sikker Havn Ergoterapi</span><iframe src="https://mayaergo.vercel.app/" title="Sikker Havn Ergoterapi" loading="lazy" tabindex="-1" scrolling="no" sandbox="allow-scripts allow-same-origin"></iframe></span></span>
+        </a>
+        <div class="details">
+          <p><span lang="en">The clinic helps children, young people and adults with ADHD, autism and related challenges. The site explains the services and lets visitors book or get in touch.</span><span lang="da">Klinikken hjælper børn, unge og voksne med ADHD, autisme og relaterede udfordringer. Siden forklarer ydelserne og lader besøgende booke eller tage kontakt.</span></p>
+          <ul class="features"><li><span lang="en">Online booking through EasyPractice</span><span lang="da">Online booking via EasyPractice</span></li><li><span lang="en">Services and prices pages</span><span lang="da">Sider med ydelser og priser</span></li><li><span lang="en">Contact form and map</span><span lang="da">Kontaktformular og kort</span></li><li><span lang="en">Cookie choice</span><span lang="da">Cookievalg</span></li></ul>
+          <ul class="tags"><li>Next.js</li><li>EasyPractice</li><li>Google Maps</li></ul>
+          <div class="actions">
+            <a class="button" href="https://mayaergo.vercel.app/" target="_blank" rel="noopener"><span lang="en">Visit site</span><span lang="da">Besøg siden</span></a>
+            <button class="button ghost device" type="button" aria-pressed="false"><span lang="en">Show phone version</span><span lang="da">Vis mobilversion</span></button>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="project pilot">
+      <div class="wrap">
+        <div class="project-head">
+          <h3>BrandPilot</h3>
+          <p class="kind"><span lang="en">Website for a social media service</span><span lang="da">Hjemmeside til en service for sociale medier</span></p>
+        </div>
+        <a class="preview" href="https://brandpilot.dk/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <span class="window"><span class="address">brandpilot.dk</span><span class="screen"><span class="loading">BrandPilot</span><iframe src="https://brandpilot.dk/" title="BrandPilot" loading="lazy" tabindex="-1" scrolling="no" sandbox="allow-scripts allow-same-origin"></iframe></span></span>
+        </a>
+        <div class="details">
+          <p><span lang="en">BrandPilot runs Instagram and Facebook for Danish businesses. The site presents the offer and what it costs.</span><span lang="da">BrandPilot driver Instagram og Facebook for danske virksomheder. Siden præsenterer tilbuddet og prisen.</span></p>
+          <ul class="features"><li><span lang="en">Text, graphics and video</span><span lang="da">Tekst, grafik og video</span></li><li><span lang="en">The customer approves, BrandPilot posts</span><span lang="da">Kunden godkender, BrandPilot udgiver</span></li><li><span lang="en">From 2,500 kr a month, no lock-in</span><span lang="da">Fra 2.500 kr/md., ingen binding</span></li></ul>
+          <ul class="tags"><li>Next.js</li></ul>
+          <div class="actions">
+            <a class="button" href="https://brandpilot.dk/" target="_blank" rel="noopener"><span lang="en">Visit site</span><span lang="da">Besøg siden</span></a>
+            <button class="button ghost device" type="button" aria-pressed="false"><span lang="en">Show phone version</span><span lang="da">Vis mobilversion</span></button>
+          </div>
+        </div>
+      </div>
+    </article>
+      </div>
+    </section>
+
+    <section id="details">
+      <div class="wrap">
+        <h2><span lang="en">What goes into my websites</span><span lang="da">Det indgår i mine hjemmesider</span></h2>
+        <ul class="points">
+          <li><svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="9" width="30" height="23" rx="3"/><path d="M12 39h14"/><rect x="30" y="20" width="14" height="23" rx="3"/></svg><h3><span lang="en">Works on every screen</span><span lang="da">Virker på alle skærme</span></h3><p><span lang="en">Layouts that adapt from phone to desktop, so visitors can read and click comfortably.</span><span lang="da">Layouts, der tilpasser sig fra mobil til computer, så besøgende nemt kan læse og klikke.</span></p></li>
+          <li><svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="9" width="36" height="33" rx="4"/><path d="M6 19h36M15 5v8M33 5v8M17 30l5 5 10-10"/></svg><h3><span lang="en">Booking and contact</span><span lang="da">Booking og kontakt</span></h3><p><span lang="en">Sikker Havn has online booking and a contact form, so clients can get in touch straight from the site.</span><span lang="da">Sikker Havn har online booking og kontaktformular, så kunder kan tage kontakt direkte fra siden.</span></p></li>
+          <li><svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="21" r="14"/><path d="M31 31l11 11M15 18h12M15 25h8"/></svg><h3><span lang="en">Ready to be shared</span><span lang="da">Klar til at blive delt</span></h3><p><span lang="en">Page titles, descriptions and preview text help people understand a link before they open it.</span><span lang="da">Sidetitler, beskrivelser og forhåndsvisninger hjælper folk med at forstå et link, før de åbner det.</span></p></li>
+          <li><svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="10" r="4"/><path d="M8 19l16 3 16-3M24 22v9l-8 12M24 31l8 12"/></svg><h3><span lang="en">Built for more people</span><span lang="da">Bygget til flere</span></h3><p><span lang="en">Details such as a skip-to-content link on Sikker Havn help visitors who navigate by keyboard.</span><span lang="da">Detaljer som et spring-til-indhold-link på Sikker Havn hjælper besøgende, der bruger tastaturet.</span></p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2><span lang="en">Self-taught, and still learning.</span><span lang="da">Selvlært og stadig nysgerrig.</span></h2>
+        <div>
+          <p class="quote"><span lang="en">I like building websites because I get to turn an idea into something real that people can open and use.</span><span lang="da">Jeg kan lide at bygge hjemmesider, fordi jeg får lov at gøre en idé til noget virkeligt, som folk kan åbne og bruge.</span></p>
+          <p><span lang="en">I've learned through online courses, videos and practice. I'm looking for a job where I can build websites and keep getting better.</span><span lang="da">Jeg har lært gennem onlinekurser, videoer og øvelse. Jeg søger et job, hvor jeg kan bygge hjemmesider og blive ved med at udvikle mig.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack">
+      <div class="wrap">
+        <h2><span lang="en">Technologies</span><span lang="da">Teknologier</span></h2>
+        <p class="sub"><span lang="en">Pick one to see what it does, with a short example.</span><span lang="da">Vælg en for at se, hvad den gør, med et kort eksempel.</span></p>
+        <div class="filters">
+          <button type="button" data-filter="all" aria-pressed="true"><span lang="en">All</span><span lang="da">Alle</span></button>
+          <button type="button" data-filter="front" aria-pressed="false"><span lang="en">Frontend</span><span lang="da">Frontend</span></button>
+          <button type="button" data-filter="frame" aria-pressed="false"><span lang="en">Frameworks</span><span lang="da">Frameworks</span></button>
+          <button type="button" data-filter="back" aria-pressed="false"><span lang="en">Backend</span><span lang="da">Backend</span></button>
+        </div>
+        <div class="explorer">
+          <div class="tabs">
+          <button type="button" data-group="front" data-tech="0" aria-pressed="true">HTML</button>
+          <button type="button" data-group="front" data-tech="1" aria-pressed="false">CSS</button>
+          <button type="button" data-group="front" data-tech="2" aria-pressed="false">JavaScript</button>
+          <button type="button" data-group="front" data-tech="3" aria-pressed="false">TypeScript</button>
+          <button type="button" data-group="frame" data-tech="4" aria-pressed="false">React</button>
+          <button type="button" data-group="frame" data-tech="5" aria-pressed="false">Next.js</button>
+          <button type="button" data-group="frame" data-tech="6" aria-pressed="false">Angular</button>
+          <button type="button" data-group="front" data-tech="7" aria-pressed="false">Tailwind CSS</button>
+          <button type="button" data-group="back" data-tech="8" aria-pressed="false">Node.js</button>
+          </div>
+          <div class="panels">
+          <div class="panel" data-tech="0">
+            <h3>HTML</h3>
+            <p><span lang="en">The structure of every web page.</span><span lang="da">Strukturen på enhver hjemmeside.</span></p>
+            <pre><code>&lt;article&gt;
+  &lt;h2&gt;Sikker Havn&lt;/h2&gt;
+  &lt;a href="/kontakt"&gt;Kontakt&lt;/a&gt;
+&lt;/article&gt;</code></pre>
+          </div>
+          <div class="panel" data-tech="1" hidden>
+            <h3>CSS</h3>
+            <p><span lang="en">Layout, colours and responsive design.</span><span lang="da">Layout, farver og responsivt design.</span></p>
+            <pre><code>.projects {
+  display: grid;
+  gap: 2rem;
+}</code></pre>
+          </div>
+          <div class="panel" data-tech="2" hidden>
+            <h3>JavaScript</h3>
+            <p><span lang="en">Makes pages react to the visitor.</span><span lang="da">Får siden til at reagere på brugeren.</span></p>
+            <pre><code>button.addEventListener("click", () =&gt; {
+  menu.classList.toggle("open");
+});</code></pre>
+          </div>
+          <div class="panel" data-tech="3" hidden>
+            <h3>TypeScript</h3>
+            <p><span lang="en">JavaScript with types that catch mistakes early.</span><span lang="da">JavaScript med typer, der fanger fejl tidligt.</span></p>
+            <pre><code>type Project = {
+  name: string;
+  url: string;
+};</code></pre>
+          </div>
+          <div class="panel" data-tech="4" hidden>
+            <h3>React</h3>
+            <p><span lang="en">Builds interfaces from reusable components.</span><span lang="da">Bygger brugerflader af genbrugelige komponenter.</span></p>
+            <pre><code>function Card({ name }) {
+  return &lt;h3&gt;{name}&lt;/h3&gt;;
+}</code></pre>
+          </div>
+          <div class="panel" data-tech="5" hidden>
+            <h3>Next.js</h3>
+            <p><span lang="en">React framework with routing and server rendering. Both projects above use it.</span><span lang="da">React-framework med routing og server-rendering. Begge projekter ovenfor bruger det.</span></p>
+            <pre><code>export default function Page() {
+  return &lt;h1&gt;Kontakt&lt;/h1&gt;;
+}</code></pre>
+          </div>
+          <div class="panel" data-tech="6" hidden>
+            <h3>Angular</h3>
+            <p><span lang="en">A full framework for larger web apps.</span><span lang="da">Et komplet framework til større webapps.</span></p>
+            <pre><code>@Component({
+  selector: "app-hello",
+  template: "&lt;h1&gt;Hej&lt;/h1&gt;",
+})
+export class HelloComponent {}</code></pre>
+          </div>
+          <div class="panel" data-tech="7" hidden>
+            <h3>Tailwind CSS</h3>
+            <p><span lang="en">Styling with small utility classes.</span><span lang="da">Styling med små utility-klasser.</span></p>
+            <pre><code>&lt;button class="rounded-lg px-4 py-2"&gt;
+  Send
+&lt;/button&gt;</code></pre>
+          </div>
+          <div class="panel" data-tech="8" hidden>
+            <h3>Node.js</h3>
+            <p><span lang="en">Runs JavaScript on the server.</span><span lang="da">Kører JavaScript på serveren.</span></p>
+            <pre><code>import { createServer } from "node:http";
+
+createServer((req, res) =&gt; res.end("Hej"))
+  .listen(3000);</code></pre>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2><span lang="en">Hiring? Write to me.</span><span lang="da">Søger I en udvikler? Skriv til mig.</span></h2>
+        <p><a class="email" href="mailto:hamstapf@gmail.com">hamstapf@gmail.com</a></p>
+        <div class="actions">
+          <button class="button" id="copy-button" type="button"><span lang="en">Copy email</span><span lang="da">Kopiér e-mail</span></button>
+          <a class="button ghost" href="https://github.com/olist99" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">© <span id="year"></span> Oliver Stapf</div></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
