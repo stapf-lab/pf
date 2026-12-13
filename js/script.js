@@ -119,8 +119,8 @@ const answers = {
     da: "HTML  CSS  JavaScript  TypeScript\nReact  Next.js  Angular  Node.js\nTailwind CSS",
   },
   contact: {
-    en: "email:  hamstapf@gmail.com\ngithub: github.com/olist99",
-    da: "e-mail: hamstapf@gmail.com\ngithub: github.com/olist99",
+    en: "email:  hamstapf@gmail.com\ngithub: github.com/stapf-lab",
+    da: "e-mail: hamstapf@gmail.com\ngithub: github.com/stapf-lab",
   },
 };
 const output = document.querySelector(".term-out");
